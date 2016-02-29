@@ -1,20 +1,21 @@
-Welcome to the CS6392015team3 wiki!
+# Welcome to the CS6392015team3 wiki!
 
-Wiki Template
-
-App name TempPat
-Team 
+## _**TempPat**_  - Team Three
 Team members 
-Chris Ortega, lieutenant, co20140n@pace.edu
+
+Renato Andrade, Product Owner and Lead Developer, 
+
+Christopher Ortega, Lieutenant Developer, co20140n@pace.edu
 
 
-Pictures, emails and roles
+Arfhan Ahmad, Developer, aa53082n@pace.edu
+
+====Add Picture====
 	
-Short description of the app
-In good English (not technical)
-Do not use words such as design, textboxes, screens, pages etc
+
+
 The app will be a crowd-sourced guide to Brazilians living outside of Brazil. With this app, users will be able to search for Brazilian places like restaurants, parties and so on. The user will also be able to rate and review other places (not strictly Brazilian), so that it will be easier to find places that Brazilian people will enjoy. If the user finds an interesting place, the user itself can make a place or event visible to all the other users.
-Idea Proposal
+### The Idea
 Link
 Calendar
 Link to the calendar
@@ -55,5 +56,4 @@ Create pages if necessary to make the documentation easier to read
 Please do not use long urls. Use short urls
 The organization of the wiki can be changed but all the components must be available
 The size of the images on the wiki must be adapted
-
 
